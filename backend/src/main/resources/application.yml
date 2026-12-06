@@ -1,5 +1,5 @@
 server:
-  port: ${SERVER_PORT:8080}
+  port: ${SERVER_PORT:8081}
   error:
     include-message: never
     include-stacktrace: never
@@ -15,7 +15,7 @@ server:
 
 spring:
   application:
-    name: leadnest-crm
+    name: leadnest-
   datasource:
     url: ${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3307/leadnest?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&connectionTimeZone=UTC&characterEncoding=utf8}
     username: ${SPRING_DATASOURCE_USERNAME:leadnest}
