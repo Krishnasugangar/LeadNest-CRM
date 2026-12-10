@@ -28,7 +28,7 @@ import java.util.List;
 
 public final class ApiDtos {
 
-    private ApiDtos() {
+     ApiDtos() {
     }
 
     public record MessageResponse(String message) {
