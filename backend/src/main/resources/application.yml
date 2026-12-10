@@ -15,7 +15,7 @@ server:
 
 spring:
   application:
-    name: leadnes
+    name: leadnest-crm
   datasource:
     url: ${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3307/leadnest?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&connectionTimeZone=UTC&characterEncoding=utf8}
     username: ${SPRING_DATASOURCE_USERNAME:leadnest}
